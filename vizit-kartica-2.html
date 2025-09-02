@@ -1,0 +1,129 @@
+</div>
+</div>
+</div>
+
+<div class="business-card">
+<div class="card-back">
+  <div class="back-header">
+    <div class="back-title">NAŠE USLUGE</div>
+    <div class="back-subtitle">Kvalitet i pouzdanost</div>
+  </div>
+  <div class="services-grid">
+    <div class="service-item">
+      <i class="fas fa-spray-can"></i>
+      <span>Industrijska hemija</span>
+    </div>
+    <div class="service-item">
+      <i class="fas fa-toilet-paper"></i>
+      <span>Higijenski materijal</span>
+    </div>
+    <div class="service-item">
+      <i class="fas fa-boxes"></i>
+      <span>Potrošna oprema</span>
+    </div>
+    <div class="service-item">
+      <i class="fas fa-truck"></i>
+      <span>Brza isporuka</span>
+    </div>
+  </div>
+  <div class="qr-section">
+    <div class="qr-code">QR</div>
+    <div class="qr-text">Skenirajte za više informacija</div>
+  </div>
+</div>
+</div>
+</div>
+<!-- Card Pair 2 -->
+<div class="print-card-pair">
+<div class="business-card">
+<div class="card-front">
+  <div class="logo-section">
+    <div class="logo">CleanPro</div>
+    <div class="tagline">PROFESIONALNA DISTRIBUCIJA</div>
+  </div>
+  <div class="contact-section">
+    <div class="name">Marko Petrović</div>
+    <div class="position">Generalni direktor</div>
+    <div class="contact-grid">
+      <div class="contact-item">
+        <i class="fas fa-phone"></i>
+        <span>+381 60 123 4567</span>
+      </div>
+      <div class="contact-item">
+        <i class="fas fa-envelope"></i>
+        <span>info@cleanpro.rs</span>
+      </div>
+      <div class="contact-item">
+        <i class="fas fa-globe"></i>
+        <span>www.cleanpro.rs</span>
+      </div>
+      <div class="contact-item">
+        <i class="fas fa-map-marker-alt"></i>
+        <span>Beograd, Srbija</span>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+<div class="business-card">
+<div class="card-back">
+  <div class="back-header">
+    <div class="back-title">NAŠE USLUGE</div>
+    <div class="back-subtitle">Kvalitet i pouzdanost</div>
+  </div>
+  <div class="services-grid">
+    <div class="service-item">
+      <i class="fas fa-spray-can"></i>
+      <span>Industrijska hemija</span>
+    </div>
+    <div class="service-item">
+      <i class="fas fa-toilet-paper"></i>
+      <span>Higijenski materijal</span>
+    </div>
+    <div class="service-item">
+      <i class="fas fa-boxes"></i>
+      <span>Potrošna oprema</span>
+    </div>
+    <div class="service-item">
+      <i class="fas fa-truck"></i>
+      <span>Brza isporuka</span>
+    </div>
+  </div>
+  <div class="qr-section">
+    <div class="qr-code">QR</div>
+    <div class="qr-text">Skenirajte za više informacija</div>
+  </div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="controls">
+<button class="control-btn print-btn" onclick="togglePrintLayout(true)">🖨️ Štampaj vizit kartice</button>
+<button class="control-btn layout-btn" onclick="togglePrintLayout()">📄 Prikaži za štampanje</button>
+</div>
+
+<script>
+function togglePrintLayout(print = false) {
+const cardContainer = document.querySelector('.card-container');
+const printLayout = document.querySelector('.print-layout');
+if (printLayout.style.display === 'grid') {
+printLayout.style.display = 'none';
+cardContainer.style.display = 'flex';
+} else {
+printLayout.style.display = 'grid';
+cardContainer.style.display = 'none';
+if (print) {
+  setTimeout(() => {
+    window.print();
+    setTimeout(() => {
+      printLayout.style.display = 'none';
+      cardContainer.style.display = 'flex';
+    }, 100);
+  }, 100);
+}
+}
+}
+</script>
+</body>
+</html>
